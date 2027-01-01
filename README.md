@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="./intro.svg?v=6" width="100%" alt="Devansh Halder Technical Introduction"/>
+  <img src="https://raw.githubusercontent.com/Devanshhalder/Devanshhalder/main/intro.svg?v=20270102" width="100%" alt="Devansh Halder"/>
 </p>
-
 
 
 ## 🌐 Socials:
