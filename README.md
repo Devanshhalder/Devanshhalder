@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Devanshhalder/Devanshhalder/main/intro.svg?v=20270102" width="100%" alt="Devansh Halder"/>
+  <img src="https://raw.githubusercontent.com/Devanshhalder/Devanshhalder/main/intro-v2.svg" width="100%" alt="Devansh Halder"/>
 </p>
 
 
