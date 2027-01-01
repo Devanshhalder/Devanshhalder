@@ -1,5 +1,5 @@
 # ⚙️ Technical Profile:
-**Hackathon Achievements**<br>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━<br>- 2nd Place – Next GenX Expo 2026 | Team Antigravity<br>- Internal Selection – Smart India Hackathon 2026 | Team YuvaMinds
+**🏆 Hackathon Achievements**<br>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━<br>- 2nd Place – Next GenX Expo 2026 | Team Antigravity<br>- Internal Selection – Smart India Hackathon 2026 | Team YuvaMinds<br>- 8th Rank – HackOctober Fest | Bhopal
 
 
 ## 🌐 Socials:
