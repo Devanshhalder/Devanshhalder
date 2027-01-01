@@ -1,58 +1,140 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
-  <rect width="180" height="180" rx="20" fill="#0d1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#183c4b"/>
+      <stop offset="1" stop-color="#07131e"/>
+    </linearGradient>
+    <radialGradient id="core">
+      <stop stop-color="#d5ffff"/>
+      <stop offset=".3" stop-color="#00f5ff"/>
+      <stop offset="1" stop-color="#087bff"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
 
+  <rect width="320" height="320" rx="25" fill="#070b12"/>
+
+  <!-- Background grid -->
+  <path d="M0 40H320 M0 80H320 M0 120H320 M0 160H320 M0 200H320 M0 240H320 M0 280H320
+           M40 0V320 M80 0V320 M120 0V320 M160 0V320 M200 0V320 M240 0V320 M280 0V320"
+        stroke="#12303b" stroke-width=".6" opacity=".5"/>
+
+  <!-- Rotating outer holographic rings -->
+  <g fill="none" stroke="#00eaff" filter="url(#glow)">
+    <ellipse cx="160" cy="151" rx="125" ry="65" stroke-width="1.5"
+      stroke-dasharray="35 12 8 12">
+      <animateTransform attributeName="transform" type="rotate"
+        from="0 160 151" to="360 160 151" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="160" cy="151" rx="105" ry="105" stroke-width="1"
+      stroke-dasharray="5 14">
+      <animateTransform attributeName="transform" type="rotate"
+        from="360 160 151" to="0 160 151" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <!-- Orbiting energy particles -->
+  <g fill="#00f5ff" filter="url(#glow)">
+    <circle cx="160" cy="45" r="4">
+      <animateTransform attributeName="transform" type="rotate"
+        from="0 160 151" to="360 160 151" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="160" cy="45" r="3">
+      <animateTransform attributeName="transform" type="rotate"
+        from="180 160 151" to="540 160 151" dur="7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Robot floating motion -->
   <g>
     <animateTransform attributeName="transform" type="translate"
-      values="0 0;0 -7;0 0" dur="1.5s" repeatCount="indefinite"/>
+      values="0 0;0 -7;0 0" dur="2.5s" repeatCount="indefinite"/>
 
     <!-- Antenna -->
-    <path d="M90 43 V29" stroke="#3fb950" stroke-width="4"/>
-    <circle cx="90" cy="25" r="6" fill="#f0c674">
-      <animate attributeName="r" values="5;7;5" dur="1s" repeatCount="indefinite"/>
+    <path d="M160 65V45" stroke="#00eaff" stroke-width="4" filter="url(#glow)"/>
+    <circle cx="160" cy="39" r="7" fill="#00eaff" filter="url(#glow)">
+      <animate attributeName="r" values="5;9;5" dur="1.4s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- Head -->
-    <rect x="43" y="45" width="94" height="76" rx="20" fill="#238636"/>
-    <rect x="53" y="56" width="74" height="48" rx="12" fill="#161b22"/>
+    <!-- Main head -->
+    <rect x="92" y="67" width="136" height="112" rx="28"
+      fill="url(#body)" stroke="#00eaff" stroke-width="3" filter="url(#glow)"/>
 
-    <!-- Blinking eyes -->
-    <ellipse cx="75" cy="78" rx="6" ry="7" fill="#58a6ff">
-      <animate attributeName="ry" values="7;1;7" dur="3s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="105" cy="78" rx="6" ry="7" fill="#58a6ff">
-      <animate attributeName="ry" values="7;1;7" dur="3s" repeatCount="indefinite"/>
-    </ellipse>
+    <rect x="105" y="81" width="110" height="80" rx="19"
+      fill="#07131e" stroke="#126d89" stroke-width="2"/>
 
-    <!-- Smile -->
-    <path d="M77 91 Q90 101 103 91" stroke="#3fb950"
-      fill="none" stroke-width="3" stroke-linecap="round"/>
+    <!-- Animated scanning eyes -->
+    <g fill="#00f5ff" filter="url(#glow)">
+      <ellipse cx="132" cy="116" rx="10" ry="13">
+        <animate attributeName="ry" values="13;2;13" dur="4s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="188" cy="116" rx="10" ry="13">
+        <animate attributeName="ry" values="13;2;13" dur="4s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
 
-    <!-- Left arm -->
-    <rect x="29" y="70" width="13" height="38" rx="7" fill="#238636"/>
+    <!-- Mouth display -->
+    <path d="M135 143H185" stroke="#00eaff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M145 151H175" stroke="#087bff" stroke-width="2"/>
 
-    <!-- Waving right arm -->
+    <!-- Side panels -->
+    <path d="M92 103H80V142H92 M228 103H240V142H228"
+      fill="none" stroke="#00eaff" stroke-width="4"/>
+
+    <!-- Body -->
+    <path d="M112 180L100 205V250H220V205L208 180Z"
+      fill="url(#body)" stroke="#00eaff" stroke-width="3"/>
+
+    <!-- Chest reactor -->
+    <circle cx="160" cy="215" r="23" fill="#082738"
+      stroke="#00eaff" stroke-width="3"/>
+    <circle cx="160" cy="215" r="13" fill="url(#core)" filter="url(#glow)">
+      <animate attributeName="r" values="10;15;10" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Arms -->
+    <g fill="#123447" stroke="#00eaff" stroke-width="3">
+      <rect x="72" y="187" width="24" height="59" rx="11"/>
+      <rect x="224" y="187" width="24" height="59" rx="11"/>
+    </g>
+
+    <!-- Animated waving hand -->
     <g>
       <animateTransform attributeName="transform" type="rotate"
-        values="0 137 69;-35 137 69;0 137 69"
-        dur="1s" repeatCount="indefinite"/>
-      <rect x="131" y="67" width="13" height="42" rx="7" fill="#3fb950"/>
+        values="0 236 190;-28 236 190;0 236 190"
+        dur="1.2s" repeatCount="indefinite"/>
+      <path d="M236 192L252 171" stroke="#00eaff" stroke-width="10"
+        stroke-linecap="round"/>
+      <circle cx="255" cy="168" r="9" fill="#00eaff" filter="url(#glow)"/>
     </g>
 
     <!-- Legs -->
-    <rect x="62" y="116" width="19" height="23" rx="6" fill="#238636"/>
-    <rect x="99" y="116" width="19" height="23" rx="6" fill="#238636"/>
-
-    <!-- Feet -->
-    <rect x="56" y="134" width="28" height="9" rx="4" fill="#3fb950"/>
-    <rect x="96" y="134" width="28" height="9" rx="4" fill="#3fb950"/>
+    <path d="M126 250V270H145V250 M175 250V270H194V250"
+      fill="#123447" stroke="#00eaff" stroke-width="3"/>
+    <path d="M116 273H151V282H116 M169 273H204V282H169"
+      fill="#087bff" stroke="#00eaff" stroke-width="2"/>
   </g>
 
-  <!-- Floating particles -->
-  <circle cx="25" cy="35" r="2" fill="#3fb950">
-    <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="153" cy="45" r="3" fill="#58a6ff">
-    <animate attributeName="opacity" values="0;1;0" dur="2.5s" repeatCount="indefinite"/>
-  </circle>
+  <!-- Floating data particles -->
+  <g fill="#00eaff">
+    <circle cx="52" cy="110" r="3">
+      <animate attributeName="cy" values="110;75;110" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".1;1;.1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="268" cy="125" r="3">
+      <animate attributeName="cy" values="125;85;125" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;.1;1" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="70" cy="240" r="2"/>
+    <circle cx="250" cy="260" r="2"/>
+  </g>
+
+  <!-- Scanning beam -->
+  <rect x="105" y="85" width="110" height="2" fill="#00f5ff" opacity=".7">
+    <animate attributeName="y" values="85;157;85" dur="2.5s" repeatCount="indefinite"/>
+  </rect>
 </svg>
