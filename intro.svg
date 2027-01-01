@@ -1,94 +1,95 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="900" height="230" viewBox="0 0 900 230">
+     width="1000" height="330" viewBox="0 0 1000 330">
 
   <defs>
-    <linearGradient id="green" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#3fb950"/>
-      <stop offset="50%" stop-color="#58a6ff"/>
-      <stop offset="100%" stop-color="#3fb950"/>
-      <animateTransform attributeName="gradientTransform"
-        type="translate" from="-1 0" to="1 0"
-        dur="5s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#58a6ff"/>
     </linearGradient>
-
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-
-    <clipPath id="reveal">
-      <rect x="0" y="0" width="900" height="65">
-        <animate attributeName="width"
-          values="0;900;900" keyTimes="0;0.7;1"
-          dur="3s" repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
   </defs>
 
-  <!-- Small terminal label -->
-  <text x="12" y="25"
-        fill="#3fb950" font-family="monospace"
-        font-size="13" letter-spacing="3">
-    &gt; DEVELOPER_PROFILE / 2027
+  <!-- Profile label -->
+  <text x="20" y="30" fill="#3fb950"
+        font-family="monospace" font-size="13"
+        letter-spacing="3">
+    PORTFOLIO / DEVELOPER PROFILE
   </text>
 
-  <!-- Main name -->
-  <g clip-path="url(#reveal)">
-    <text x="10" y="105"
-          fill="#e6edf3"
-          font-family="Arial, Helvetica, sans-serif"
-          font-size="58" font-weight="bold"
-          letter-spacing="1">
-      DEVANSH HALDER
-    </text>
-  </g>
+  <!-- Decorative code symbol -->
+  <text x="790" y="125" fill="url(#neon)"
+        font-family="monospace" font-size="105"
+        font-weight="bold" opacity="0.9"
+        filter="url(#softGlow)">
+    &lt;/&gt;
+  </text>
 
-  <!-- Blinking cursor -->
-  <rect x="620" y="61" width="4" height="48"
-        fill="#3fb950">
-    <animate attributeName="opacity"
-      values="1;0;1" dur="0.8s"
-      repeatCount="indefinite"/>
-  </rect>
+  <!-- Main identity -->
+  <text x="18" y="112" fill="#e6edf3"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="64" font-weight="bold"
+        letter-spacing="-1">
+    DEVANSH
+  </text>
 
-  <!-- Animated underline -->
-  <rect x="12" y="125" width="430" height="3"
-        rx="2" fill="url(#green)" filter="url(#glow)">
+  <text x="18" y="177" fill="#e6edf3"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="64" font-weight="bold"
+        letter-spacing="-1">
+    HALDER
+  </text>
+
+  <!-- Animated accent -->
+  <rect x="20" y="195" width="120" height="4"
+        rx="2" fill="url(#neon)">
     <animate attributeName="width"
-      values="0;430;430" dur="2s"
-      repeatCount="indefinite"/>
+             values="30;120;30"
+             dur="3s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Professional identity -->
-  <text x="12" y="165"
-        fill="#c9d1d9"
+  <!-- Education and focus -->
+  <text x="20" y="235" fill="#c9d1d9"
         font-family="Arial, Helvetica, sans-serif"
-        font-size="19">
-    Computer Science Undergraduate
+        font-size="19" font-weight="bold">
+    B.Tech Computer Science | LNCT Bhopal
   </text>
 
-  <text x="12" y="195"
-        fill="#8b949e"
+  <text x="20" y="265" fill="#8b949e"
         font-family="Arial, Helvetica, sans-serif"
-        font-size="15">
-    Software Engineering  •  Applied AI  •  Full-Stack Development
+        font-size="16">
+    Building with code, exploring AI, solving real-world problems.
   </text>
 
-  <!-- Animated status indicator -->
-  <circle cx="15" cy="220" r="4" fill="#3fb950">
-    <animate attributeName="opacity"
-      values="1;0.3;1" dur="1.5s"
-      repeatCount="indefinite"/>
-  </circle>
-
-  <text x="27" y="224"
-        fill="#3fb950"
-        font-family="monospace"
-        font-size="11" letter-spacing="1">
-    ALWAYS BUILDING • ALWAYS LEARNING
+  <!-- Achievement section -->
+  <text x="20" y="305" fill="#3fb950"
+        font-family="monospace" font-size="13"
+        font-weight="bold" letter-spacing="1">
+    HACKATHON HIGHLIGHTS
   </text>
+
+  <text x="230" y="305" fill="#e6edf3"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="14">
+    2nd Place — Next Gen Expo 2026
+  </text>
+
+  <text x="500" y="305" fill="#e6edf3"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="14">
+    Internal Selection — SIH 2026
+  </text>
+
+  <text x="770" y="305" fill="#e6edf3"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="14">
+    8th Rank — HackOctober Fest
+  </text>
+
 </svg>
