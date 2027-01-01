@@ -1,0 +1,58 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <rect width="180" height="180" rx="20" fill="#0d1117"/>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0;0 -7;0 0" dur="1.5s" repeatCount="indefinite"/>
+
+    <!-- Antenna -->
+    <path d="M90 43 V29" stroke="#3fb950" stroke-width="4"/>
+    <circle cx="90" cy="25" r="6" fill="#f0c674">
+      <animate attributeName="r" values="5;7;5" dur="1s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Head -->
+    <rect x="43" y="45" width="94" height="76" rx="20" fill="#238636"/>
+    <rect x="53" y="56" width="74" height="48" rx="12" fill="#161b22"/>
+
+    <!-- Blinking eyes -->
+    <ellipse cx="75" cy="78" rx="6" ry="7" fill="#58a6ff">
+      <animate attributeName="ry" values="7;1;7" dur="3s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="105" cy="78" rx="6" ry="7" fill="#58a6ff">
+      <animate attributeName="ry" values="7;1;7" dur="3s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Smile -->
+    <path d="M77 91 Q90 101 103 91" stroke="#3fb950"
+      fill="none" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Left arm -->
+    <rect x="29" y="70" width="13" height="38" rx="7" fill="#238636"/>
+
+    <!-- Waving right arm -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate"
+        values="0 137 69;-35 137 69;0 137 69"
+        dur="1s" repeatCount="indefinite"/>
+      <rect x="131" y="67" width="13" height="42" rx="7" fill="#3fb950"/>
+    </g>
+
+    <!-- Legs -->
+    <rect x="62" y="116" width="19" height="23" rx="6" fill="#238636"/>
+    <rect x="99" y="116" width="19" height="23" rx="6" fill="#238636"/>
+
+    <!-- Feet -->
+    <rect x="56" y="134" width="28" height="9" rx="4" fill="#3fb950"/>
+    <rect x="96" y="134" width="28" height="9" rx="4" fill="#3fb950"/>
+  </g>
+
+  <!-- Floating particles -->
+  <circle cx="25" cy="35" r="2" fill="#3fb950">
+    <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="153" cy="45" r="3" fill="#58a6ff">
+    <animate attributeName="opacity" values="0;1;0" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
