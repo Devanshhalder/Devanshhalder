@@ -1,95 +1,76 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1000" height="330" viewBox="0 0 1000 330">
+     width="1000" height="260" viewBox="0 0 1000 260">
 
   <defs>
-    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#3fb950"/>
       <stop offset="100%" stop-color="#58a6ff"/>
     </linearGradient>
-    <filter id="softGlow">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
 
-  <!-- Profile label -->
-  <text x="20" y="30" fill="#3fb950"
-        font-family="monospace" font-size="13"
-        letter-spacing="3">
-    PORTFOLIO / DEVELOPER PROFILE
-  </text>
-
-  <!-- Decorative code symbol -->
-  <text x="790" y="125" fill="url(#neon)"
-        font-family="monospace" font-size="105"
-        font-weight="bold" opacity="0.9"
-        filter="url(#softGlow)">
-    &lt;/&gt;
-  </text>
-
-  <!-- Main identity -->
-  <text x="18" y="112" fill="#e6edf3"
+  <!-- Name -->
+  <text x="20" y="75"
+        fill="#e6edf3"
         font-family="Arial, Helvetica, sans-serif"
-        font-size="64" font-weight="bold"
-        letter-spacing="-1">
-    DEVANSH
+        font-size="43"
+        font-weight="bold">
+    Devansh Halder
   </text>
 
-  <text x="18" y="177" fill="#e6edf3"
+  <!-- Technical details with gear icon -->
+  <g transform="translate(24 105)">
+    <g fill="none" stroke="#3fb950" stroke-width="3">
+      <circle cx="12" cy="12" r="7"/>
+      <path d="M12 0V4 M12 20V24 M0 12H4 M20 12H24
+               M3.5 3.5L6.5 6.5 M17.5 17.5L20.5 20.5
+               M20.5 3.5L17.5 6.5 M6.5 17.5L3.5 20.5"/>
+    </g>
+  </g>
+
+  <text x="62" y="125"
+        fill="#c9d1d9"
         font-family="Arial, Helvetica, sans-serif"
-        font-size="64" font-weight="bold"
-        letter-spacing="-1">
-    HALDER
+        font-size="19"
+        font-weight="bold">
+    Software Engineering  •  Applied AI  •  Full-Stack Development
   </text>
 
-  <!-- Animated accent -->
-  <rect x="20" y="195" width="120" height="4"
-        rx="2" fill="url(#neon)">
-    <animate attributeName="width"
-             values="30;120;30"
-             dur="3s" repeatCount="indefinite"/>
-  </rect>
-
-  <!-- Education and focus -->
-  <text x="20" y="235" fill="#c9d1d9"
-        font-family="Arial, Helvetica, sans-serif"
-        font-size="19" font-weight="bold">
-    B.Tech Computer Science | LNCT Bhopal
-  </text>
-
-  <text x="20" y="265" fill="#8b949e"
+  <text x="62" y="155"
+        fill="#8b949e"
         font-family="Arial, Helvetica, sans-serif"
         font-size="16">
-    Building with code, exploring AI, solving real-world problems.
+    Java  •  Python  •  TypeScript  •  React  •  FastAPI  •  PostgreSQL
   </text>
 
-  <!-- Achievement section -->
-  <text x="20" y="305" fill="#3fb950"
-        font-family="monospace" font-size="13"
-        font-weight="bold" letter-spacing="1">
-    HACKATHON HIGHLIGHTS
-  </text>
+  <!-- Accent divider -->
+  <rect x="20" y="177" width="960" height="2" rx="1"
+        fill="url(#accent)" opacity=".8"/>
 
-  <text x="230" y="305" fill="#e6edf3"
+  <!-- Quote -->
+  <text x="20" y="207"
+        fill="#e6edf3"
         font-family="Arial, Helvetica, sans-serif"
-        font-size="14">
-    2nd Place — Next Gen Expo 2026
+        font-size="18"
+        font-style="italic">
+    "Build with curiosity. Understand the fundamentals.
   </text>
 
-  <text x="500" y="305" fill="#e6edf3"
+  <text x="20" y="232"
+        fill="#e6edf3"
         font-family="Arial, Helvetica, sans-serif"
-        font-size="14">
-    Internal Selection — SIH 2026
+        font-size="18"
+        font-style="italic">
+    Learn by creating. Improve with every iteration."
   </text>
 
-  <text x="770" y="305" fill="#e6edf3"
+  <!-- All three achievements in one bottom line -->
+  <text x="20" y="254"
+        fill="#3fb950"
         font-family="Arial, Helvetica, sans-serif"
-        font-size="14">
-    8th Rank — HackOctober Fest
+        font-size="13"
+        font-weight="bold">
+    🥈 2nd Place — NEXT GEN EXPO 2026  •  Internal Selection — SIH 2026  •  8th Rank — HackOctober Fest
   </text>
 
 </svg>
