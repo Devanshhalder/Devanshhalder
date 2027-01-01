@@ -1,6 +1,16 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Devanshhalder/Devanshhalder/main/intro-v2.svg" width="100%" alt="Devansh Halder"/>
-</p>
+## 👨‍💻 Software Engineering | Applied AI | Full-Stack Development
+
+Interested in building practical software solutions, exploring AI technologies, and solving real-world problems through code.
+
+**Tech Stack:** Java • Python • TypeScript • React • FastAPI • PostgreSQL • Git • GitHub
+
+> Build with curiosity. Understand the fundamentals. Learn by creating. Improve with every iteration.
+
+### 🏆 Hackathon Highlights
+
+- 🥈 **2nd Place — NEXT GEN EXPO 2026** | Team AntiGravity — InnerSight
+- **Internal Selection — Smart India Hackathon 2026** | Team YuvaMinds — KarigarKart
+- **8th Rank — HackOctober Fest** | Bhopal
 
 
 ## 🌐 Socials:
