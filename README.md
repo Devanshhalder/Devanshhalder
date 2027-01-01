@@ -1,4 +1,4 @@
-# 💫 About Me:
+# Devansh Halder:
 • Currently working on: Full-Stack Development and AI-driven Software Projects<br><br>• Looking to collaborate on: Innovative Software Engineering, AI/ML and Open-Source Projects<br><br>• Seeking guidance in: Advanced DSA, System Design and Scalable Software Architecture<br><br>• Currently learning: Java, Data Structures & Algorithms, Backend Engineering and Artificial Intelligence<br><br>• Ask me about: Software Development, Problem Solving, Hackathons and Emerging Technologies<br><br>• Fun fact: Passionate about transforming complex ideas into impactful technology solutions.
 
 
